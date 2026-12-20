@@ -36,8 +36,17 @@ HIP SDK 可通过环境变量 `HIP_PATH` 指定。启动器也检查 `D:\AMD_ROC
 
 当前项目使用 Visual Studio C++ v145、Windows SDK 和 HIP 工具链。默认开发路径在项目文件中，可覆盖 `DqnRocmRoot` 和 `DqnGpuArch`；当前验证架构为 `gfx1151`。运行 `tests/run_competency_regressions.ps1 -IncludeGpu` 执行隔离构建及回归；该脚本的本机工具路径需按环境调整。
 
-公开仓库首次发布使用源码快照，不附带旧训练数据或本机诊断记录；原始提交见 `SOURCE_PROVENANCE.json`。第三方 ADLX 的许可文件位于其源码目录，HIP/驱动由用户从 AMD 安装。视频资源保留项目已有内容。本项目未新增开源许可授权。
+公开仓库首次发布使用源码快照，不附带旧训练数据或本机诊断记录；原始提交见 `SOURCE_PROVENANCE.json`。第三方 ADLX 的许可文件位于其源码目录，HIP/驱动由用户从 AMD 安装。
 
 项目开发由多种模型参与协作。按项目维护者提供的名单，参与模型包括：小米 Mimo V2.5 Pro、V2.6 Pro Flash；DeepSeek V4 Pro Flash、V4.1 Flash；GPT 5.6、Sol 5.6 Luna、6.1 sol、6 Astra luna。名称按维护者提供的称呼记录。
 
 发布整理协作署名：GPT6-Astra（仅指本次发布整理，不代表全部开发贡献）。
+
+## 许可证
+
+本项目的原创代码采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE)。该许可不向 Anthropic 及第 2 条所列的其他主体授予使用权。再分发时须保留版权和许可声明，衍生作品也须遵守第 2 条。
+
+以下内容不在本项目的授权范围内。
+
+- 第三方代码及资源各自适用原有许可，包括 [AMD ADLX SDK](GPU_Analyzer/third_party/adlx/)。
+- 视频及其转换、嵌入的数据由原权利人保留权利，包括 `DQN_Main_TUI_No_Terminal/` 下的 `badapple_80x25_mono.bav` 和 `badapple_bav_data.h`。
